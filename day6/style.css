@@ -1,0 +1,53 @@
+table{
+    border-collapse: collapse;
+}
+tr,th,td{
+    border: 1px solid;
+}
+img{
+    width: 250px;
+    height: 250px;
+    opacity: 0.5;
+}
+img:hover{
+    opacity: 1.0;
+}
+ul{
+    list-style: none;
+}
+.MainNav{
+    display: flex;
+}
+.MainNav li{
+    margin: 12px;
+}
+li.pushright {
+    margin-left: auto;
+}
+.mybtn{
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    transition: 2.5s;
+}
+.redbtn{
+    border: 2px solid red;
+}
+.greenbtn{
+    border: 2px solid green;
+}
+.bluebtn{
+    border: 2px solid blue;
+}
+.redbtn:hover{
+    background-color: red;
+    color: white;
+}
+.greenbtn:hover{
+    background-color: green;
+    color: white;
+}
+.bluebtn:hover{
+    background-color:blue;
+    color: white;
+}
